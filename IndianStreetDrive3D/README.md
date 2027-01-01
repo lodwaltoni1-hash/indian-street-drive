@@ -3,9 +3,10 @@
 Open-world 3D Indian driving & racing game for Android built with a custom C++20 engine, **Vulkan 1.1** (primary, dynamically probed via `dlopen`) + **OpenGL ES 3.1 / 3.0** fallback, 1K Horizon-inspired PBR texture pack, toggleable **RTX FX**, realistic 4-wheel physics, living Indian traffic/pedestrians, and competitive AI racing.
 
 ## Download APK
-Grab the signed ~113 MB release APK (`IndianStreetDrive3D-v3.0-HorizonRTX.apk`, `arm64-v8a` + `x86_64`, 16 KB page-aligned, APK Signature v2/v3) from the **GitHub Releases** page (`v3.0.0-horizon-rtx`).
+Download the signed **93.4 MB** APK (`IndianStreetDrive3D-v3.0-HorizonRTX.apk`, `arm64-v8a` + `x86_64`, 16 KB page-aligned, APK Signature v2/v3) directly from GitHub:
+- **[Direct Download (`IndianStreetDrive3D-v3.0-HorizonRTX.apk`)](https://github.com/lodwaltoni1-hash/indian-street-drive/raw/v3-horizon-rtx/downloads/IndianStreetDrive3D-v3.0-HorizonRTX.apk)**
 
-*(Note: All ~113 MB consists of genuine GPU-ready `.isdt` textures, 4 sky panoramas, dual-ABI native engines, and SPIR-V shaders — zero dummy padding.)*
+*(Contains all 34 genuine `.isdt` assets — 26 active 1K PBR textures, Indian signs & 4 sky panoramas stored uncompressed `0%` + 8 companion normal maps losslessly deflated — zero dummy padding.)*
 
 ## Key Features
 - **Horizon 1K PBR Texture & Skybox Pack (`tools/bake_horizon_assets.cpp`):** 24× `1024×1024` seamless PBR albedo/normal/emissive maps (`103 MB`), 6× `512×512` Indian shop signs & HSRP plate (`CHAI / TEA & SNACKS`, Dhaba, Mart, Sweets, Petrol), and 4× `1024×512` equirectangular sky panoramas (`8.1 MB`: dawn, noon, sunset, night).

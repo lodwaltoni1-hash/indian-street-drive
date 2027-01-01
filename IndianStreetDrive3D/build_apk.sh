@@ -76,7 +76,39 @@ cp "$BUILD_DIR/unsigned_base.apk" "$BUILD_DIR/unsigned.apk"
 )
 (
     cd "$ROOT/app/src/main"
-    zip -q -0 -r -u "$BUILD_DIR/unsigned.apk" assets/textures assets/sky
+    zip -q -0 -u "$BUILD_DIR/unsigned.apk" \
+        assets/textures/asphalt.isdt \
+        assets/textures/asphalt_nrm.isdt \
+        assets/textures/circuit.isdt \
+        assets/textures/footpath.isdt \
+        assets/textures/grass.isdt \
+        assets/textures/dirt.isdt \
+        assets/textures/bldg_glass.isdt \
+        assets/textures/bldg_res.isdt \
+        assets/textures/bldg_market.isdt \
+        assets/textures/bldg_village.isdt \
+        assets/textures/bldg_ind.isdt \
+        assets/textures/metal_flake.isdt \
+        assets/textures/emissive_win.isdt \
+        assets/textures/tire_tread.isdt \
+        assets/textures/stunt_grid.isdt \
+        assets/textures/checker_kerb.isdt \
+        assets/textures/sign_chai.isdt \
+        assets/textures/sign_dhaba.isdt \
+        assets/textures/sign_mart.isdt \
+        assets/textures/sign_sweets.isdt \
+        assets/textures/sign_petrol.isdt \
+        assets/textures/plate_hsrp.isdt \
+        assets/sky/*.isdt
+    zip -q -6 -u "$BUILD_DIR/unsigned.apk" \
+        assets/textures/circuit_nrm.isdt \
+        assets/textures/footpath_nrm.isdt \
+        assets/textures/grass_nrm.isdt \
+        assets/textures/dirt_nrm.isdt \
+        assets/textures/bldg_glass_nrm.isdt \
+        assets/textures/bldg_res_nrm.isdt \
+        assets/textures/bldg_ind_nrm.isdt \
+        assets/textures/tire_tread_nrm.isdt
 )
 
 echo "=== [6/6] Aligning & signing release APK ==="
