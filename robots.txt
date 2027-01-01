@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lodwaltoni1-hash.github.io/indian-street-drive/sitemap.xml
