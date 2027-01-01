@@ -2,8 +2,9 @@
 
 > **New: [Indian Street Drive 3D v3.0 — Horizon RTX Edition](IndianStreetDrive3D/README.md)**
 > Upgraded C++20 engine with **Vulkan 1.1** (primary + honest `VK_KHR_ray_query` probe) & **OpenGL ES 3.1/3.0** fallback, 1K Horizon-style PBR textures + 4 sky panoramas (34 real `.isdt` assets, zero dummy padding), toggleable **RTX FX**, 12 vehicles, 8 Indian districts + Stunt Arena, living traffic/pedestrians, AI racing (5 personalities), 10 game modes, coins/progression, and 3D garage.
-> **Direct APK Download (`~93 MB`, Android 7.0+, `arm64-v8a` + `x86_64`, v2/v3 signed):**
-> **[Download `IndianStreetDrive3D-v3.0-HorizonRTX.apk`](https://github.com/lodwaltoni1-hash/indian-street-drive/raw/v3-horizon-rtx/downloads/IndianStreetDrive3D-v3.0-HorizonRTX.apk)** • [View file page](https://github.com/lodwaltoni1-hash/indian-street-drive/blob/v3-horizon-rtx/downloads/IndianStreetDrive3D-v3.0-HorizonRTX.apk) • [PR #1](https://github.com/lodwaltoni1-hash/indian-street-drive/pull/1)
+> **Official Page (by EGX_senpai):** https://lodwaltoni1-hash.github.io/indian-street-drive/
+> **Direct APK Download (`93.4 MB`, Android 7.0+, `arm64-v8a` + `x86_64`, v2/v3 signed):**
+> **[Download `IndianStreetDrive3D-v3.0-HorizonRTX.apk`](https://raw.githubusercontent.com/lodwaltoni1-hash/indian-street-drive/v3-horizon-rtx/downloads/IndianStreetDrive3D-v3.0-HorizonRTX.apk)** • [View file page](https://github.com/lodwaltoni1-hash/indian-street-drive/blob/v3-horizon-rtx/downloads/IndianStreetDrive3D-v3.0-HorizonRTX.apk) • [PR #1](https://github.com/lodwaltoni1-hash/indian-street-drive/pull/1)
 
 ---
 
