@@ -1,0 +1,16 @@
+# Build outputs & caches
+build_linux/
+android/.gradle/
+android/app/.cxx/
+android/app/build/
+android/build/
+*.apk
+*.aab
+*.so
+
+# Local machine & signing secrets (NEVER commit!)
+android/local.properties
+android/release.keystore
+*.keystore
+*.jks
+test_renders/

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized road perspective -->
+    <path android:fillColor="#222938" android:pathData="M34,86 L48,40 L60,40 L74,86 Z" />
+    <path android:strokeColor="#F2BE18" android:strokeWidth="2" android:pathData="M54,44 L54,82" />
+    <!-- Sleek GT car silhouette facing forward -->
+    <path android:fillColor="#E66418" android:strokeColor="#FFFFFF" android:strokeWidth="1.6"
+        android:pathData="M30,66 L36,48 L44,41 L64,41 L72,48 L78,66 L76,74 L32,74 Z" />
+    <path android:fillColor="#1A3A5C" android:pathData="M39,49 L45,43 L63,43 L69,49 Z" />
+    <path android:fillColor="#FFF6D6" android:pathData="M34,58 L44,58 L42,62 L33,62 Z" />
+    <path android:fillColor="#FFF6D6" android:pathData="M64,58 L74,58 L75,62 L66,62 Z" />
+</vector>
