@@ -5,6 +5,7 @@ android/app/.cxx/
 android/app/build/
 android/build/
 *.apk
+!downloads/*.apk
 *.aab
 *.so
 

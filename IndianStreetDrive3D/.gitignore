@@ -1,0 +1,27 @@
+# Build artifacts & caches
+build_apk_out/
+.gradle/
+dist/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+local.properties
+
+# Baked large uncompressed textures/skyboxes (regenerate via tools/bake_horizon_assets.cpp)
+app/src/main/assets/textures/*.isdt
+app/src/main/assets/sky/*.isdt
+
+# Host compiled binaries & raw PPM dumps
+tools/bake_horizon_assets
+tests/test_core
+tests/render_preview
+tests/*.ppm
+*.o
+*.so
+
+# IDE / OS
+.idea/
+.DS_Store
+__pycache__/
